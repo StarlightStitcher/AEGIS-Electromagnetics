@@ -1,5 +1,7 @@
 <div align="center">
 
+![AEGIS project banner](assets/aegis-banner.png)
+
 # AEGIS
 ### Applied Electromagnetics & Computational Engineering
 
@@ -34,12 +36,16 @@ The archive emphasizes the engineering process: deriving and implementing models
 ```text
 AEGIS-Electromagnetics/
 ├── README.md
+├── assets/
+│   ├── aegis-banner.png
+│   └── README.md
 ├── labs/
 │   ├── lab-01-forces-between-charged-objects/
 │   ├── lab-02-numerical-methods-in-electromagnetics/
 │   ├── lab-03-designing-capacitors/
 │   ├── lab-04-currents-and-magnetic-fields/
-│   └── lab-05-inductance-and-magnetic-sensing/
+│   ├── lab-05-inductance-and-magnetic-sensing/
+│   └── AEGIS_MATLAB_Source_Archive/
 ├── shared/
 │   └── README.md
 └── docs/
@@ -63,7 +69,7 @@ The submitted reports are preserved as academic records. Any later clarification
 
 ## Status
 
-The five laboratory reports have been supplied for this archive. An organized [MATLAB source collection](labs/AEGIS_MATLAB_Source_Archive/) is included under `labs/`, with scripts grouped by investigation and an accompanying README and manifest. The original ZIP is retained as a convenient download. Native simulation projects and raw exports are included only where supplied; missing items are not reconstructed.
+The five laboratory reports have been supplied for this archive. An organized [MATLAB source collection](labs/AEGIS_MATLAB_Source_Archive/) is included under `labs/`, with scripts grouped by investigation and an accompanying README and manifest. Native simulation projects and raw exports are included only where supplied; missing items are not reconstructed.
 
 ---
 
