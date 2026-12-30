@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.slxc
+*.mex*
+# COMSOL generated and temporary files
+*.mph.lock
+*.log
+# Editor / operating system
+.DS_Store
+Thumbs.db
+.vscode/
