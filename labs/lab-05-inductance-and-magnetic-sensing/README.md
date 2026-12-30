@@ -16,6 +16,7 @@ These values are transcribed from the available course document and should be re
 
 ## Included source
 - [Lab 05 course document](Lab5%20EGRE%20309.pdf)
+- [Organized MATLAB source archive](../AEGIS_MATLAB_Source_Archive.zip) — includes the Module 1 starter script, `part_model.m`, `sweep_part.m`, and `zone_width.m`.
 
 ## Reproducibility and provenance
-The document refers to `sim_coil.m` and contains responses and design calculations, but the standalone MATLAB simulator, helper files, raw measurement records, and complete experimental setup documentation are not included here. No missing source code or test data has been recreated.
+The Module 1 source scripts are preserved in the MATLAB source archive. `mod1_start_Lab5.m` and `sweep_part.m` depend on `sim_coil.m`; the starter script also calls `plot_coil_field.m`. Those Module 0 dependencies are not present in the supplied source archive, so the full workflow is not self-contained. Raw measurement records and complete experimental setup documentation are also unavailable. No missing source code or test data has been recreated.
