@@ -13,3 +13,5 @@ This group report documents electrostatic investigations using MATLAB and COMSOL
 
 ## Provenance and reproducibility
 The report lists Regina Velazquez Hernandez, Andrea Mrkaja, and Sophia Nguyen as authors. MATLAB and COMSOL are described in the report, but their native project files and standalone source dependencies are not included in this folder. The submitted PDF is preserved as the available record; no missing scripts or simulation projects have been reconstructed.
+
+- [MATLAB source files](../AEGIS_MATLAB_Source_Archive/) — extracted source collection for Lab 01.
