@@ -63,7 +63,7 @@ The submitted reports are preserved as academic records. Any later clarification
 
 ## Status
 
-The five laboratory reports have been supplied for this archive. An organized [MATLAB source archive](labs/AEGIS_MATLAB_Source_Archive.zip) is included under `labs/`. It groups the supplied scripts for Labs 1–5 by investigation and preserves the uploaded source files. The archive README and manifest describe file organization and known dependencies. Native simulation projects and raw exports are included only where supplied; missing items are not reconstructed.
+The five laboratory reports have been supplied for this archive. An organized [MATLAB source collection](labs/AEGIS_MATLAB_Source_Archive/) is included under `labs/`, with scripts grouped by investigation and an accompanying README and manifest. The original ZIP is retained as a convenient download. Native simulation projects and raw exports are included only where supplied; missing items are not reconstructed.
 
 ---
 
