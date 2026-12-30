@@ -17,3 +17,5 @@ This group investigation used the Biot–Savart law, MATLAB, and superposition t
 
 ## Provenance and reproducibility
 The report lists Sophia Nguyen, Andrea Mrkaja, and Regina Velazquez Hernandez as authors. MATLAB functions and scripts are embedded in the PDF, but the standalone source files and all simulator/helper dependencies are not currently included. The PDF is retained as the original group deliverable.
+
+- [MATLAB source files](../AEGIS_MATLAB_Source_Archive/) — extracted source collection for Lab 04.
