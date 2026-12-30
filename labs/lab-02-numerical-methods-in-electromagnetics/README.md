@@ -17,3 +17,5 @@ For the circular-conductor solution, the report gives a 101 × 101 grid and conv
 
 ## Provenance and reproducibility
 The report lists Sophia Nguyen, Andrea Mrkaja, and Regina Velazquez Hernandez as authors. Code is reproduced in the submitted PDF, but separate runnable MATLAB files and helper dependencies are not currently included. The report's embedded code should not be treated as a complete standalone project until those dependencies are recovered.
+
+- [MATLAB source files](../AEGIS_MATLAB_Source_Archive/) — extracted source collection for Lab 02.
