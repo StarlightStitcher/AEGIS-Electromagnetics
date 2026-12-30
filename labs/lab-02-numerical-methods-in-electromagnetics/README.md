@@ -1,17 +1,19 @@
 # Lab 02 — Numerical Methods in Electromagnetics
 
 ## Overview
-This investigation applied finite-difference methods to electrostatic potential problems and used numerical solutions to visualize electric fields.
+This group report applies finite-difference methods to electrostatic potential problems and uses numerical solutions to visualize electric fields for several geometries.
 
-## Topics
-- Laplace's equation and the relationship between electric potential and electric field.
-- Finite-difference discretization on a 2D grid.
-- Gauss–Seidel iteration and convergence tolerance.
-- Opposite point charges, circular conductors, square conductors, and a parallel-plate capacitor.
-- Comparison of numerical and analytical solutions.
+## Modules and methods
+- **Module 0 — Point-charge electric field:** builds on the point-charge calculations from Lab 01 and develops the numerical field workflow.
+- **Module 1 — Circular conducting rods:** solves for potential around a circular conductor and compares the numerical result with an analytical reference.
+- **Module 2 — Square conductors and parallel-plate capacitors:** applies the numerical method to non-circular conductor geometries and a parallel-plate configuration.
+- The report explains the relationship between electric potential and electric field, Laplace's equation in charge-free regions, finite-difference discretization, and iterative Gauss–Seidel updates.
 
-## Reported numerical detail
-The circular-conductor solution used a 101 × 101 grid and reported convergence after 3,225 iterations, with a final maximum potential change of approximately 9.9977 × 10⁻⁷ V against a 10⁻⁶ V tolerance.
+## Reported numerical result
+For the circular-conductor solution, the report gives a 101 × 101 grid and convergence after 3,225 iterations. The final maximum potential change was approximately 9.9977 × 10⁻⁷ V, meeting the stated 10⁻⁶ V tolerance.
 
-## Archive contents
-Place the submitted report, MATLAB scripts, helper functions, COMSOL files if applicable, and figures here when available. Preserve the original scripts and their comments.
+## Included source
+- [Submitted group report, including MATLAB code appendices](Lab2%20-%20Group%20Report%20-%20EGRE%20309-3.pdf)
+
+## Provenance and reproducibility
+The report lists Sophia Nguyen, Andrea Mrkaja, and Regina Velazquez Hernandez as authors. Code is reproduced in the submitted PDF, but separate runnable MATLAB files and helper dependencies are not currently included. The report's embedded code should not be treated as a complete standalone project until those dependencies are recovered.
